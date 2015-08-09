@@ -6,14 +6,14 @@ In this system , the user will give his syntactically-correct program as an inpu
 
 ##Modules
 
-**User Interface**
+_**User Interface**_
 
 The user will submit the program to be verified. He/she can verify the correctness of their code and its logic by giving a source code as an input to the system. Code-Checker using ATP accepts C programs to be verified. 
 
-**Verification Module**
+_**Verification Module**_
 
 The system will take the C program from the user as input and it will check for logical errors present in the program. There errors include unreachable code blocks, infinite loops, infinite recursions, return value mismatch etc.
 
-**Notification Module**
+_**Notification Module**_
 
-In this module, after verifying the program, the system will inform the user whether the C source code is logically correct or not. The interaction with the user is provided in the form of messages .If the program is verified correctly then a “Successfully verified” message will be displayed. Else, the system will give warnings, which are presented to the user in the form of error messages, according to which the user may modify their program. For beginners in coding, this will help them learn in an iterative fashion.
+In this module, after verifying the program, the system will inform the user whether the C source code is logically correct or not. The interaction with the user is provided in the form of messages. If the program is verified correctly then a “Successfully verified” message will be displayed. Else, the system will give warnings, which are presented to the user in the form of error messages, according to which the user may modify their program. For beginners in coding, this will help them learn in an iterative fashion.
